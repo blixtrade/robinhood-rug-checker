@@ -1,19 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="290" viewBox="0 0 820 290">
-  <rect width="820" height="290" rx="12" fill="#0d1117" stroke="#262c36" stroke-width="1"/>
-  <rect width="820" height="38" rx="12" fill="#161b22"/>
-  <rect y="26" width="820" height="12" fill="#161b22"/>
-  <circle cx="22" cy="19" r="6" fill="#ff5f56"/>
-  <circle cx="42" cy="19" r="6" fill="#ffbd2e"/>
-  <circle cx="62" cy="19" r="6" fill="#27c93f"/>
-  <text x="410" y="23" text-anchor="middle" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" font-weight="600">robinhood-rug-checker — Robinhood Chain (L2)</text>
-  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13">
-    <text x="24" y="66" fill="#58a6ff">$ <tspan fill="#f0f6fc">rh-rug-check 0x5884aD2f920c162CFBbACc88C9C51AA75eC09E02 --testnet</tspan></text>
-  <text x="24" y="92" fill="#f0f6fc" font-weight="700">Amazon (AMZN)  0x5884ad2f...09e02  [Robinhood Chain Testnet · 46630]</text>
-  <text x="24" y="113" fill="#8b949e" font-weight="400">309,883 holders  ·  direct RPC + Blockscout v2 inspection</text>
-  <text x="24" y="134" fill="#e5e7eb" font-weight="400"></text>
-  <text x="24" y="155" fill="#d29922" font-weight="700">Risk score 35/100  CAUTION</text>
-  <text x="24" y="176" fill="#d29922" font-weight="400">  ▲ Active contract owner — on-chain owner controls admin functions</text>
-  <text x="24" y="197" fill="#f85149" font-weight="400">  ▲ Mint selector found in bytecode — mint(address,uint256) present</text>
-  <text x="24" y="218" fill="#3fb950" font-weight="400">  ✔ Verified source code — contract verified on Blockscout</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="230" viewBox="0 0 920 230">
+  <rect width="920" height="230" rx="14" fill="#0b101b" stroke="#24304d" stroke-width="1.4"/>
+  <rect width="920" height="40" rx="14" fill="#121a2d"/>
+  <rect y="26" width="920" height="14" fill="#121a2d"/>
+  <line x1="0" y1="40" x2="920" y2="40" stroke="#24304d" stroke-width="1"/>
+  <circle cx="24" cy="20" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="20" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="20" r="6" fill="#27c93f"/>
+  <text x="460" y="24" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" font-weight="600">robinhood-rug-checker — Arbitrum Orbit L2 Bytecode Scanner</text>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13.2">
+    <text x="26" y="70" fill="#14f195" font-weight="700">$ <tspan fill="#f8fafc" font-weight="500">npx -y github:blixtrade/robinhood-rug-checker 0x5884aD2f920c162CFBbACc88C9C51AA75eC09E02 --testnet</tspan></text>
+    <text x="26" y="98" fill="#f8fafc" font-weight="700" xml:space="preserve">Token (RH)  0x5884ad2f...9e02  [Robinhood Chain Testnet · 46630]</text>
+    <text x="26" y="120" fill="#94a3b8" font-weight="400" xml:space="preserve">4,812B runtime bytecode  ·  EIP-1967 / Beacon / UUPS inspected</text>
+    <text x="26" y="142" fill="#14f195" font-weight="700" xml:space="preserve">Risk score 10/100  LOW RISK</text>
+    <text x="26" y="164" fill="#14f195" font-weight="400" xml:space="preserve">  ✔ No proxy or SELFDESTRUCT detected   Immutable bytecode verified.</text>
+    <text x="26" y="186" fill="#14f195" font-weight="400" xml:space="preserve">  ✔ Ownership renounced                 owner() is zero address.</text>
   </g>
 </svg>

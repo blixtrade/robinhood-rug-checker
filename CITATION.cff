@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "Robinhood Chain Rug Checker MCP Server"
+message: "If you use this software in research, trading bots, or AI agents, please cite it using this metadata."
+type: software
+authors:
+  - name: "Blix Trade"
+    website: "https://blixtrade.github.io"
+repository-code: "https://github.com/blixtrade/robinhood-rug-checker"
+url: "https://blixtrade.github.io/robinhood-rug-checker/"
+license: MIT
+version: "1.1.0"
+keywords:
+  - robinhood-chain
+  - evm
+  - bytecode
+  - rug-checker
+  - mcp

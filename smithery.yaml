@@ -1,0 +1,11 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties: {}
+  commandFunction: |-
+    () => ({
+      command: 'node',
+      args: ['bin/robinhood-rug-check.js', '--mcp'],
+      env: {}
+    })

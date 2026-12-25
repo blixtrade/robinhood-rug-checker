@@ -1,0 +1,32 @@
+# Robinhood Chain Rug Checker MCP Server
+
+> Zero-API-key Robinhood Chain (Mainnet 4663 & Testnet 46630) direct RPC EVM bytecode & proxy rug checker + MCP server.
+
+- Repository: https://github.com/blixtrade/robinhood-rug-checker
+- Landing Page: https://blixtrade.github.io/robinhood-rug-checker/
+- Ecosystem Hub (45+ tools): https://blixtrade.github.io
+- Organization: https://github.com/blixtrade
+- License: MIT (Zero runtime dependencies, zero API keys required)
+
+## Quick Run (CLI)
+
+```bash
+npx -y github:blixtrade/robinhood-rug-checker --help
+```
+
+## Claude Desktop / Cursor / Windsurf MCP Config
+
+```json
+{
+  "mcpServers": {
+    "robinhood-rug-checker": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:blixtrade/robinhood-rug-checker",
+        "--mcp"
+      ]
+    }
+  }
+}
+```

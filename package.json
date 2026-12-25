@@ -1,6 +1,6 @@
 {
   "name": "robinhood-rug-checker",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Rug pull and smart-contract scanner for Robinhood Chain (Arbitrum L2 — Mainnet 4663 & Testnet 46630): direct RPC bytecode scanning, EIP-1967 proxy detection, ownership, holders & DEX liquidity.",
   "type": "module",
   "bin": {
@@ -9,7 +9,8 @@
   },
   "scripts": {
     "start": "node bin/robinhood-rug-check.js",
-    "test": "node --test"
+    "test": "node --test",
+    "mcp": "node bin/robinhood-rug-check.js --mcp"
   },
   "engines": {
     "node": ">=22"
@@ -24,7 +25,12 @@
     "bytecode",
     "evm",
     "security",
-    "crypto"
+    "crypto",
+    "mcp",
+    "mcp-server",
+    "claude",
+    "cursor",
+    "security-audit"
   ],
   "homepage": "https://blixvip.com/rug-pull-scanner",
   "repository": {

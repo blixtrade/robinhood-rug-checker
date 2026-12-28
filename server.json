@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.blixtrade/robinhood-rug-checker",
   "title": "Robinhood Chain Rug Checker MCP Server",
-  "description": "Zero-API-key Robinhood Chain (Mainnet 4663 & Testnet 46630) direct RPC EVM bytecode & proxy rug checker + MCP server.",
+  "description": "Zero-key Robinhood Chain L2 smart-contract bytecode & rug scanner MCP server.",
   "version": "1.1.0",
   "websiteUrl": "https://blixtrade.github.io/robinhood-rug-checker/",
   "repository": {

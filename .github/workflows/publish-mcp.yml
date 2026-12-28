@@ -1,0 +1,47 @@
+name: Publish to MCP Registry
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag to publish (e.g. v1.0.0)"
+        required: false
+permissions:
+  contents: write
+  id-token: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      TAG: ${{ inputs.tag || github.ref_name }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.TAG }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm test
+      - name: Build .mcpb bundle
+        run: |
+          npx -y @anthropic-ai/mcpb@2.1.2 validate manifest.json
+          npx -y @anthropic-ai/mcpb@2.1.2 pack . robinhood-rug-checker.mcpb
+      - name: Upload bundle to GitHub Release
+        run: gh release upload "$TAG" robinhood-rug-checker.mcpb --clobber
+      - name: Point server.json at release bundle
+        run: |
+          sha=$(sha256sum robinhood-rug-checker.mcpb | cut -d' ' -f1)
+          url="https://github.com/${GITHUB_REPOSITORY}/releases/download/${TAG}/robinhood-rug-checker.mcpb"
+          node -e '
+            const fs = require("fs");
+            const s = JSON.parse(fs.readFileSync("server.json", "utf8"));
+            s.packages = [{ registryType: "mcpb", identifier: process.argv[1], fileSha256: process.argv[2], transport: { type: "stdio" } }];
+            fs.writeFileSync("server.json", JSON.stringify(s, null, 2));
+          ' "$url" "$sha"
+      - name: Publish to Official MCP Registry
+        run: |
+          curl -sL https://github.com/modelcontextprotocol/registry/releases/download/v1.8.9/mcp-publisher_linux_amd64.tar.gz | tar xz mcp-publisher
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish

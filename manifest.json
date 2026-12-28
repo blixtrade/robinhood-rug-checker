@@ -1,0 +1,40 @@
+{
+  "manifest_version": "0.3",
+  "name": "robinhood-rug-checker",
+  "display_name": "Robinhood Chain Rug Checker MCP",
+  "version": "1.1.0",
+  "description": "Zero-key Robinhood Chain L2 smart-contract bytecode & rug scanner MCP server.",
+  "author": {
+    "name": "Blix Trade",
+    "url": "https://blixvip.com"
+  },
+  "homepage": "https://blixtrade.github.io/robinhood-rug-checker/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/blixtrade/robinhood-rug-checker"
+  },
+  "support": "https://github.com/blixtrade/robinhood-rug-checker/issues",
+  "license": "MIT",
+  "keywords": [
+    "crypto",
+    "mcp",
+    "defi",
+    "blixtrade"
+  ],
+  "server": {
+    "type": "node",
+    "entry_point": "bin/robinhood-rug-check.js",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/bin/robinhood-rug-check.js",
+        "--mcp"
+      ]
+    }
+  },
+  "compatibility": {
+    "runtimes": {
+      "node": ">=18.0.0"
+    }
+  }
+}

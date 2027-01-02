@@ -1,6 +1,6 @@
 {
   "name": "robinhood-rug-checker",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Rug pull and smart-contract scanner for Robinhood Chain (Arbitrum L2 — Mainnet 4663 & Testnet 46630): direct RPC bytecode scanning, EIP-1967 proxy detection, ownership, holders & DEX liquidity.",
   "type": "module",
   "bin": {
